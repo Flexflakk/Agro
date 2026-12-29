@@ -1,0 +1,8 @@
+{
+  "name": "AgroRiobamba - Soluciones Agrícolas",
+  "description": "Plataforma integral para agricultura en Riobamba: E-commerce, inventario, facturación y asesoría técnica.",
+  "requestFramePermissions": [
+    "geolocation"
+  ],
+  "majorCapabilities": []
+}
